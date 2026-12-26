@@ -27,6 +27,6 @@
   <p>Star Catcher is a casual arcade game and does not knowingly collect personal data from children.</p>
 
   <h2>5. Contact</h2>
-  <p>For support or privacy questions, email <a href="mailto:your-support-harshitdiwanji@gmail.com">your-support-email@example.com</a>.</p>
+  <p>For support or privacy questions, email <a href="mailto:harshitdiwanji@gmail.com">your-support-email@example.com</a>.</p>
 </body>
 </html>
